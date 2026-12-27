@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mobs_reworked",
+  "version": "${version}",
+  "name": "Mobs Reworked",
+  "description": "Server-authoritative mob behavior settings, starting with creepers.",
+  "authors": ["ratguardiain"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.ratguardiain.mobsreworked.MobsReworkedMod"],
+    "client": ["dev.ratguardiain.mobsreworked.client.MobsReworkedClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
