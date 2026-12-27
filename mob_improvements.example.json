@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "creepers": {
+    "mode": "vanilla",
+    "detectionRange": 16.0,
+    "hearingRange": 16.0,
+    "griefing": true,
+    "explosionDamageMultiplier": 1.0,
+    "fuseSeconds": 1.5
+  }
+}
